@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b35">
+  <title>Contactos de emergência — Carolina</title>
+  <style>
+    :root { color-scheme: light; --green:#123b35; --mint:#eaf4ef; --ink:#172522; --muted:#60716c; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; padding:24px 16px; display:grid; place-items:center;
+      background:linear-gradient(160deg,#eaf4ef,#f7f8f5 58%,#e9efeb); font-family:Arial,Helvetica,sans-serif; color:var(--ink); }
+    main { width:min(100%,440px); background:#fff; border:1px solid #dce7e1; border-radius:24px; padding:28px 22px;
+      box-shadow:0 12px 36px rgba(18,59,53,.10); }
+    .badge { display:inline-block; padding:7px 11px; border-radius:999px; background:var(--mint); color:var(--green);
+      font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+    h1 { margin:18px 0 6px; font-size:28px; line-height:1.15; color:var(--green); }
+    .name { margin:0 0 22px; color:var(--muted); font-size:15px; }
+    .notice { margin:0 0 20px; padding:13px 14px; border-left:4px solid #d4a84b; background:#fff8e9;
+      border-radius:10px; font-size:14px; line-height:1.45; }
+    .contact { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:16px 0;
+      border-top:1px solid #edf1ee; }
+    .role { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.07em; margin-bottom:4px; }
+    .person { font-size:17px; font-weight:700; }
+    .number { font-size:14px; color:var(--muted); margin-top:4px; }
+    a.call { flex:0 0 auto; display:inline-block; text-decoration:none; background:var(--green); color:#fff;
+      padding:12px 17px; min-width:104px; text-align:center; border-radius:12px; font-size:14px; font-weight:700; }
+    a.call:focus-visible { outline:3px solid #d4a84b; outline-offset:3px; }
+    .footer { margin:20px 0 0; padding-top:16px; border-top:1px solid #edf1ee; color:var(--muted);
+      font-size:12px; line-height:1.5; text-align:center; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Cartão de emergência</span>
+    <h1>Precisa de contactar a família?</h1>
+    <p class="name">CAROLINA BRANDÃO CARVALHO</p>
+    <p class="notice"><strong>Em caso de emergência:</strong> por favor, contacte um dos familiares através dos botões abaixo. Se existir perigo imediato ou necessidade de assistência médica, ligue 112.</p>
+
+    <section class="contact" aria-label="Contacto da mãe">
+      <div>
+        <div class="role">Mãe</div>
+        <div class="person">ISA BRANDÃO</div>
+        <div class="number">919 235 116</div>
+      </div>
+      <a class="call" href="tel:+351919235116" aria-label="Ligar à mãe">LIGAR</a>
+    </section>
+
+    <section class="contact" aria-label="Contacto do pai">
+      <div>
+        <div class="role">Pai</div>
+        <div class="person">DIOGO CARVALHO</div>
+        <div class="number">910 046 496</div>
+      </div>
+      <a class="call" href="tel:+351910046496" aria-label="Ligar ao pai">LIGAR</a>
+    </section>
+
+    <p class="footer">Esta página contém contactos familiares para facilitar a comunicação. Obrigado pela ajuda.</p>
+  </main>
+</body>
+</html>
